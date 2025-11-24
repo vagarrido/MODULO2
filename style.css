@@ -1,0 +1,10 @@
+body{
+    text-align: center;
+    background: rgb(65, 61, 138);
+    background: linear-gradient(90deg, rgb(36, 0, 20) 0%, rgba(35,35,83,1) 35%, rgb(48, 75, 81) 100%); 
+}
+
+h1,h2,li{
+    color: white;
+}
+
